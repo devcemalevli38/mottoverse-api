@@ -1,4 +1,4 @@
-name: Saatlik Söz (RSS + API)
+name: Yarım Saatlik Söz (RSS + API)
 
 on:
   schedule:
@@ -34,9 +34,9 @@ jobs:
           with open("sozler.json", encoding="utf-8-sig") as f:
               sozler = json.load(f)
 
-          saat = int(time.time() // 3600)
-          s = random.Random(saat).choice(sozler)
-          tarih = formatdate(saat * 3600, usegmt=True)
+          saat = int(time.time())
+          s = random.choice(sozler)
+          tarih = formatdate(saat, usegmt=True)
           link = "https://github.com/devcemalevli38/rss-feed"
 
           os.makedirs("api", exist_ok=True)
@@ -46,9 +46,9 @@ jobs:
           xml = f"""<?xml version="1.0" encoding="utf-8"?>
           <rss version="2.0">
               <channel>
-                  <title>Saatlik Rastgele Söz Akışı</title>
+                  <title>Yarım Saatlik Rastgele Söz Akışı</title>
                   <link>{link}</link>
-                  <description>Her saat rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
+                  <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
                   <lastBuildDate>{tarih}</lastBuildDate>
                   <language>tr</language>
                   <item>
@@ -72,7 +72,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add soz-xml.xml
           if ! git diff --cached --quiet; then
-            git commit -m "saatlik söz"
+            git commit -m "yarım saatlik söz"
             git pull --rebase
             git push
           fi
