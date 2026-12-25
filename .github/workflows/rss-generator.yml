@@ -24,14 +24,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Sözü seç, feed.xml ve api üret
+      - name: Sözü seç, soz-xml.xml ve api üret
         run: |
           python3 - <<'PY'
           import json, os, random, time
           from email.utils import formatdate
           from xml.sax.saxutils import escape
 
-          with open("rss-feed-json.json", encoding="utf-8-sig") as f:
+          with open("sozler.json", encoding="utf-8-sig") as f:
               sozler = json.load(f)
 
           saat = int(time.time() // 3600)
@@ -62,15 +62,15 @@ jobs:
               </channel>
           </rss>
           """
-          with open("feed.xml", "w", encoding="utf-8") as f:
+          with open("soz-xml.xml", "w", encoding="utf-8") as f:
               f.write(xml)
           PY
 
-      - name: feed.xml'i repoya yaz
+      - name: soz-xml.xml'i repoya yaz
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.xml
+          git add soz-xml.xml
           if ! git diff --cached --quiet; then
             git commit -m "saatlik söz"
             git pull --rebase
