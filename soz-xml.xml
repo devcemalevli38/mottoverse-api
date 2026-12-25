@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Fri, 25 Dec 2026 17:22:25 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 17:26:00 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 158</title>
+            <title>Söz 12</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798219345</guid>
-            <pubDate>Fri, 25 Dec 2026 17:22:25 GMT</pubDate>
-            <description>Sınırları zorlamayanlar, asla kendi sınırlarını öğrenemezler</description>
-            <author>T.S. Eliot</author>
+            <guid isPermaLink="false">quote-1798219560</guid>
+            <pubDate>Fri, 25 Dec 2026 17:26:00 GMT</pubDate>
+            <description>Kendini fetheden, dünyayı fethedenden büyüktür</description>
+            <author>Buddha</author>
         </item>
     </channel>
 </rss>
