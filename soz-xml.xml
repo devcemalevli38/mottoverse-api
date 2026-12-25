@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Fri, 25 Dec 2026 17:21:53 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 17:22:25 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 199</title>
+            <title>Söz 158</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798219313</guid>
-            <pubDate>Fri, 25 Dec 2026 17:21:53 GMT</pubDate>
-            <description>Zor olanı başarmak zaman alır, imkansız olanı başarmak ise biraz daha fazla</description>
-            <author>Çin Atasözü</author>
+            <guid isPermaLink="false">quote-1798219345</guid>
+            <pubDate>Fri, 25 Dec 2026 17:22:25 GMT</pubDate>
+            <description>Sınırları zorlamayanlar, asla kendi sınırlarını öğrenemezler</description>
+            <author>T.S. Eliot</author>
         </item>
     </channel>
 </rss>
