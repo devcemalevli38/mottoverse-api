@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0">
     <channel>
-        <title>Saatlik Rastgele Söz Akışı</title>
+        <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
-        <description>Her saat rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Fri, 25 Dec 2026 17:00:00 GMT</lastBuildDate>
+        <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
+        <lastBuildDate>Fri, 25 Dec 2026 17:21:53 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 169</title>
+            <title>Söz 199</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-499505</guid>
-            <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
-            <description>Eğer rüzgar yoksa, kürek çekmeye devam etmelisin</description>
-            <author>Latin Atasözü</author>
+            <guid isPermaLink="false">quote-1798219313</guid>
+            <pubDate>Fri, 25 Dec 2026 17:21:53 GMT</pubDate>
+            <description>Zor olanı başarmak zaman alır, imkansız olanı başarmak ise biraz daha fazla</description>
+            <author>Çin Atasözü</author>
         </item>
     </channel>
 </rss>
