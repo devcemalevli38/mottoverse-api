@@ -1,104 +1,84 @@
-name: JSON'dan Rastgele RSS Oluşturucu
+name: Saatlik Söz (RSS + API)
 
 on:
   schedule:
-    - cron: '0 * * * *'
-  workflow_dispatch: # İstediğiniz zaman elle tetiklemek için
+    - cron: '7 * * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
-  contents: write # Oluşturulan feed.xml dosyasını repoya yazabilmek için
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
-  build-and-shuffle-rss:
+  build:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
     steps:
-      - name: Depoyu Klonla
-        uses: actions/checkout@v4
-        with:
-          # Tüm Git geçmişini çekerek çakışma yönetimini (pull/rebase) sorunsuz yapmasını sağlar
-          fetch-depth: 0
+      - uses: actions/checkout@v4
 
-      - name: Node.js Ortamını Kur
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Bağımlılıkları Kur
-        # RSS standardı üretmek için 'feed' kütüphanesini hızlıca kuruyoruz
-        run: npm install feed
-
-      - name: JSON'u Oku, Karıştır ve Tek Bir RSS Ögesi Oluştur
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const fs = require('fs');
-            const { Feed } = require('feed');
-
-            // 1. JSON dosyasını yerel dizinden oku
-            const jsonPath = './rss-feed-json.json';
-            if (!fs.existsSync(jsonPath)) {
-              core.setFailed('rss-feed-json.json dosyası bulunamadı!');
-              return;
-            }
-            
-            const rawData = fs.readFileSync(jsonPath, 'utf8');
-            let quotes = JSON.parse(rawData);
-
-            if (!Array.isArray(quotes) || quotes.length === 0) {
-              core.setFailed('JSON dosyası boş veya bir dizi değil!');
-              return;
-            }
-
-            // 2. Fisher-Yates algoritması ile sözleri rastgele karıştır (Shuffle)
-            for (let i = quotes.length - 1; i > 0; i--) {
-              const j = Math.floor(Math.random() * (i + 1));
-              [quotes[i], quotes[j]] = [quotes[j], quotes[i]];
-            }
-
-            // 3. RSS Feed yapısını oluştur
-            const feed = new Feed({
-              title: "Saatlik Rastgele Söz Akışı",
-              description: "Her saat rastgele seçilen bir sözü gösteren güncel RSS feed'i.",
-              id: "https://github.com/cemal201138/rss-feed",
-              link: "https://github.com/cemal201138/rss-feed",
-              language: "tr",
-              copyright: `Tüm Hakları Saklıdır ${new Date().getFullYear()}`,
-              generator: "GitHub Actions RSS Generator"
-            });
-
-            // 4. Karıştırılmış diziden SADECE İLK elemanı (rastgele seçileni) feed'e ekle
-            const randomQuote = quotes[0];
-            
-            feed.addItem({
-              title: randomQuote.title || "Günün Rastgele Sözü",
-              id: `quote-${Date.now()}`, // Her saat benzersiz ID üreterek RSS okuyucunun yeni bir öge algılamasını sağlar
-              link: "https://github.com/cemal201138/rss-feed",
-              description: randomQuote.description,
-              author: [{ name: randomQuote.author || "Anonim" }],
-              date: new Date()
-            });
-
-            // 5. XML çıktısını feed.xml olarak kaydet
-            fs.writeFileSync('./feed.xml', feed.rss2());
-            console.log('feed.xml için rastgele bir söz başarıyla seçildi ve yazıldı.');
-
-      - name: Değişiklikleri Depoya Yükle (Push)
+      - name: Sözü seç, feed.xml ve api üret
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          
-          # Değişiklikleri yerelde index'e ekle
+          python3 - <<'PY'
+          import json, os, random, time
+          from email.utils import formatdate
+          from xml.sax.saxutils import escape
+
+          with open("rss-feed-json.json", encoding="utf-8-sig") as f:
+              sozler = json.load(f)
+
+          saat = int(time.time() // 3600)
+          s = random.Random(saat).choice(sozler)
+          tarih = formatdate(saat * 3600, usegmt=True)
+          link = "https://github.com/devcemalevli38/rss-feed"
+
+          os.makedirs("api", exist_ok=True)
+          with open("api/index.html", "w", encoding="utf-8") as f:
+              json.dump(s, f, ensure_ascii=False)
+
+          xml = f"""<?xml version="1.0" encoding="utf-8"?>
+          <rss version="2.0">
+              <channel>
+                  <title>Saatlik Rastgele Söz Akışı</title>
+                  <link>{link}</link>
+                  <description>Her saat rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
+                  <lastBuildDate>{tarih}</lastBuildDate>
+                  <language>tr</language>
+                  <item>
+                      <title>{escape(s["title"])}</title>
+                      <link>{link}</link>
+                      <guid isPermaLink="false">quote-{saat}</guid>
+                      <pubDate>{tarih}</pubDate>
+                      <description>{escape(s["description"])}</description>
+                      <author>{escape(s["author"])}</author>
+                  </item>
+              </channel>
+          </rss>
+          """
+          with open("feed.xml", "w", encoding="utf-8") as f:
+              f.write(xml)
+          PY
+
+      - name: feed.xml'i repoya yaz
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add feed.xml
-          
-          # Sadece feed.xml içeriği gerçekten değiştiyse commit yapar
-          if ! git diff-index --quiet HEAD; then
-            git commit -m "Güncelleme: RSS için yeni rastgele söz seçildi"
-            
-            # [KRİTİK DÜZELTME]: Çakışma olursa otomatik olarak botun yeni ürettiği dosyayı kabul et (-X theirs)
-            git pull --rebase -X theirs origin main
-            
-            # Güvenli bir şekilde push yap
-            git push origin main
-          else
-            echo "Herhangi bir değişiklik yok, push yapılmadı."
+          if ! git diff --cached --quiet; then
+            git commit -m "saatlik söz"
+            git pull --rebase
+            git push
           fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - uses: actions/deploy-pages@v4
