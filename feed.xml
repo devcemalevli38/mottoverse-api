@@ -2,20 +2,17 @@
 <rss version="2.0">
     <channel>
         <title>Saatlik Rastgele Söz Akışı</title>
-        <link>https://github.com/cemal201138/rss-feed</link>
+        <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her saat rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Mon, 29 Jun 2026 05:24:07 GMT</lastBuildDate>
-        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
-        <generator>GitHub Actions RSS Generator</generator>
+        <lastBuildDate>Fri, 25 Dec 2026 17:00:00 GMT</lastBuildDate>
         <language>tr</language>
-        <copyright>Tüm Hakları Saklıdır 2026</copyright>
         <item>
-            <title><![CDATA[Söz 34]]></title>
-            <link>https://github.com/cemal201138/rss-feed</link>
-            <guid isPermaLink="false">quote-1782710647804</guid>
-            <pubDate>Mon, 29 Jun 2026 05:24:07 GMT</pubDate>
-            <description><![CDATA[Gerçek sevgi emek ister]]></description>
-            <author>Dostoyevski</author>
+            <title>Söz 169</title>
+            <link>https://github.com/devcemalevli38/rss-feed</link>
+            <guid isPermaLink="false">quote-499505</guid>
+            <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
+            <description>Eğer rüzgar yoksa, kürek çekmeye devam etmelisin</description>
+            <author>Latin Atasözü</author>
         </item>
     </channel>
 </rss>
