@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Sat, 26 Dec 2026 20:03:54 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 23:35:39 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 53</title>
+            <title>Söz 59</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798315434</guid>
-            <pubDate>Sat, 26 Dec 2026 20:03:54 GMT</pubDate>
-            <description>Gülümseme iki insan arasındaki en kısa mesafedir</description>
-            <author>Victor Borge</author>
+            <guid isPermaLink="false">quote-1798328139</guid>
+            <pubDate>Sat, 26 Dec 2026 23:35:39 GMT</pubDate>
+            <description>Büyük işler küçük adımlarla başlar</description>
+            <author>Lao Tzu</author>
         </item>
     </channel>
 </rss>
