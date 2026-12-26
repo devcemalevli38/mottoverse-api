@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Sat, 26 Dec 2026 02:36:05 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 09:01:32 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 268</title>
+            <title>Söz 140</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798252565</guid>
-            <pubDate>Sat, 26 Dec 2026 02:36:05 GMT</pubDate>
-            <description>Yalnızlık, paylaşılmaz; paylaşılsa yalnızlık olmaz.</description>
-            <author>Özdemir Asaf</author>
+            <guid isPermaLink="false">quote-1798275692</guid>
+            <pubDate>Sat, 26 Dec 2026 09:01:32 GMT</pubDate>
+            <description>Başlamak için harika olmak zorunda değilsin, ama harika olmak için başlamak zorundasın</description>
+            <author>Zig Ziglar</author>
         </item>
     </channel>
 </rss>
