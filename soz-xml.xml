@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Sat, 26 Dec 2026 15:38:31 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 20:03:54 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 118</title>
+            <title>Söz 53</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798299511</guid>
-            <pubDate>Sat, 26 Dec 2026 15:38:31 GMT</pubDate>
-            <description>Sadece güneşli günlerde yürürseniz, hedefinize asla varamazsınız</description>
-            <author>Paulo Coelho</author>
+            <guid isPermaLink="false">quote-1798315434</guid>
+            <pubDate>Sat, 26 Dec 2026 20:03:54 GMT</pubDate>
+            <description>Gülümseme iki insan arasındaki en kısa mesafedir</description>
+            <author>Victor Borge</author>
         </item>
     </channel>
 </rss>
