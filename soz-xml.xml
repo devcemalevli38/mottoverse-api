@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Fri, 25 Dec 2026 22:09:10 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 02:36:05 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 28</title>
+            <title>Söz 268</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798236550</guid>
-            <pubDate>Fri, 25 Dec 2026 22:09:10 GMT</pubDate>
-            <description>Küçük işler büyük sevgilerle yapılır</description>
-            <author>Mother Teresa</author>
+            <guid isPermaLink="false">quote-1798252565</guid>
+            <pubDate>Sat, 26 Dec 2026 02:36:05 GMT</pubDate>
+            <description>Yalnızlık, paylaşılmaz; paylaşılsa yalnızlık olmaz.</description>
+            <author>Özdemir Asaf</author>
         </item>
     </channel>
 </rss>
