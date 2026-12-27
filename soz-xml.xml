@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Sun, 27 Dec 2026 16:54:42 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 21:23:07 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 138</title>
+            <title>Söz 83</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798390482</guid>
-            <pubDate>Sun, 27 Dec 2026 16:54:42 GMT</pubDate>
-            <description>Başarı, her gün tekrarlanan küçük çabaların toplamıdır</description>
-            <author>Robert Collier</author>
+            <guid isPermaLink="false">quote-1798406587</guid>
+            <pubDate>Sun, 27 Dec 2026 21:23:07 GMT</pubDate>
+            <description>İyilik yapan iyilik bulur</description>
+            <author>Atasözü</author>
         </item>
     </channel>
 </rss>
