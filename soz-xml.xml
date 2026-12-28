@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Mon, 28 Dec 2026 01:36:13 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 08:50:14 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 150</title>
+            <title>Söz 48</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798421773</guid>
-            <pubDate>Mon, 28 Dec 2026 01:36:13 GMT</pubDate>
-            <description>Zorluklar seni ezmek için değil, içindeki cevheri ortaya çıkarmak içindir</description>
-            <author>Hz. Ali</author>
+            <guid isPermaLink="false">quote-1798447814</guid>
+            <pubDate>Mon, 28 Dec 2026 08:50:14 GMT</pubDate>
+            <description>Kendine inanmak başarının ilk sırrıdır</description>
+            <author>Emerson</author>
         </item>
     </channel>
 </rss>
