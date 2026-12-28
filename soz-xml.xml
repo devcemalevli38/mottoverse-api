@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Mon, 28 Dec 2026 08:50:14 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 19:57:35 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 48</title>
+            <title>Söz 289</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798447814</guid>
-            <pubDate>Mon, 28 Dec 2026 08:50:14 GMT</pubDate>
-            <description>Kendine inanmak başarının ilk sırrıdır</description>
-            <author>Emerson</author>
+            <guid isPermaLink="false">quote-1798487855</guid>
+            <pubDate>Mon, 28 Dec 2026 19:57:35 GMT</pubDate>
+            <description>Minareyi çalan kılıfını hazırlar.</description>
+            <author>Türk Atasözü</author>
         </item>
     </channel>
 </rss>
