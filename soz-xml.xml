@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Sun, 27 Dec 2026 21:23:07 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 01:36:13 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 83</title>
+            <title>Söz 150</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798406587</guid>
-            <pubDate>Sun, 27 Dec 2026 21:23:07 GMT</pubDate>
-            <description>İyilik yapan iyilik bulur</description>
-            <author>Atasözü</author>
+            <guid isPermaLink="false">quote-1798421773</guid>
+            <pubDate>Mon, 28 Dec 2026 01:36:13 GMT</pubDate>
+            <description>Zorluklar seni ezmek için değil, içindeki cevheri ortaya çıkarmak içindir</description>
+            <author>Hz. Ali</author>
         </item>
     </channel>
 </rss>
