@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Tue, 29 Dec 2026 02:54:10 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 10:44:44 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 318</title>
+            <title>Söz 192</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798512850</guid>
-            <pubDate>Tue, 29 Dec 2026 02:54:10 GMT</pubDate>
-            <description>Aza kanaat etmeyen çoğu bulamaz.</description>
-            <author>Türk Atasözü</author>
+            <guid isPermaLink="false">quote-1798541084</guid>
+            <pubDate>Tue, 29 Dec 2026 10:44:44 GMT</pubDate>
+            <description>Hiçbir şaheser, tembel bir sanatçı tarafından üretilmemiştir</description>
+            <author>Salvador Dali</author>
         </item>
     </channel>
 </rss>
