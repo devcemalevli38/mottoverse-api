@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Tue, 29 Dec 2026 10:44:44 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 18:43:33 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 192</title>
+            <title>Söz 452</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798541084</guid>
-            <pubDate>Tue, 29 Dec 2026 10:44:44 GMT</pubDate>
-            <description>Hiçbir şaheser, tembel bir sanatçı tarafından üretilmemiştir</description>
-            <author>Salvador Dali</author>
+            <guid isPermaLink="false">quote-1798569813</guid>
+            <pubDate>Tue, 29 Dec 2026 18:43:33 GMT</pubDate>
+            <description>Acı çekmeden hiçbir şey elde edilmez.</description>
+            <author>Fyodor Dostoyevski</author>
         </item>
     </channel>
 </rss>
