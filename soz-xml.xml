@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Wed, 30 Dec 2026 15:34:48 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 21:37:54 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 375</title>
+            <title>Söz 214</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798644888</guid>
-            <pubDate>Wed, 30 Dec 2026 15:34:48 GMT</pubDate>
-            <description>Neyi arıyorsan sen osun.</description>
-            <author>Mevlana</author>
+            <guid isPermaLink="false">quote-1798666674</guid>
+            <pubDate>Wed, 30 Dec 2026 21:37:54 GMT</pubDate>
+            <description>Allah bu millete bir daha İstiklal Marşı yazdırmasın.</description>
+            <author>Mehmet Akif Ersoy</author>
         </item>
     </channel>
 </rss>
