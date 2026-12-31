@@ -4,14 +4,14 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Thu, 31 Dec 2026 09:48:07 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 13:50:55 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 379</title>
+            <title>Söz 385</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798710487</guid>
-            <pubDate>Thu, 31 Dec 2026 09:48:07 GMT</pubDate>
-            <description>Göz görmeyince gönül katlanır.</description>
+            <guid isPermaLink="false">quote-1798725055</guid>
+            <pubDate>Thu, 31 Dec 2026 13:50:55 GMT</pubDate>
+            <description>Lafla peynir gemisi yürümez.</description>
             <author>Türk Atasözü</author>
         </item>
     </channel>
