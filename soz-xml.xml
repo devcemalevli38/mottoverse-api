@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Thu, 31 Dec 2026 17:49:26 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 23:26:04 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 322</title>
+            <title>Söz 144</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798739366</guid>
-            <pubDate>Thu, 31 Dec 2026 17:49:26 GMT</pubDate>
-            <description>İnsan bilmediğinin düşmanıdır.</description>
-            <author>Hz. Ali</author>
+            <guid isPermaLink="false">quote-1798759564</guid>
+            <pubDate>Thu, 31 Dec 2026 23:26:04 GMT</pubDate>
+            <description>Duvarı yıkamıyorsan, arkasından dolaşmayı öğrenmelisin</description>
+            <author>Sun Tzu</author>
         </item>
     </channel>
 </rss>
