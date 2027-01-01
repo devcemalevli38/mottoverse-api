@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Fri, 01 Jan 2027 12:36:05 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 20:27:46 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 363</title>
+            <title>Söz 144</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798806965</guid>
-            <pubDate>Fri, 01 Jan 2027 12:36:05 GMT</pubDate>
-            <description>İnsan, insana lazımdır.</description>
-            <author>Aşık Mahzuni Şerif</author>
+            <guid isPermaLink="false">quote-1798835266</guid>
+            <pubDate>Fri, 01 Jan 2027 20:27:46 GMT</pubDate>
+            <description>Duvarı yıkamıyorsan, arkasından dolaşmayı öğrenmelisin</description>
+            <author>Sun Tzu</author>
         </item>
     </channel>
 </rss>
