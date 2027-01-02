@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Sat, 02 Jan 2027 08:24:48 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 15:44:44 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 327</title>
+            <title>Söz 256</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798878288</guid>
-            <pubDate>Sat, 02 Jan 2027 08:24:48 GMT</pubDate>
-            <description>İnsanların en hayırlısı, insanlara faydalı olandır.</description>
-            <author>Hadis-i Şerif</author>
+            <guid isPermaLink="false">quote-1798904684</guid>
+            <pubDate>Sat, 02 Jan 2027 15:44:44 GMT</pubDate>
+            <description>İnsan, yüreğinin götürdüğü yere gitmelidir.</description>
+            <author>Nazım Hikmet</author>
         </item>
     </channel>
 </rss>
