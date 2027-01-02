@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Fri, 01 Jan 2027 20:27:46 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 01:32:56 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 144</title>
+            <title>Söz 231</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798835266</guid>
-            <pubDate>Fri, 01 Jan 2027 20:27:46 GMT</pubDate>
-            <description>Duvarı yıkamıyorsan, arkasından dolaşmayı öğrenmelisin</description>
-            <author>Sun Tzu</author>
+            <guid isPermaLink="false">quote-1798853576</guid>
+            <pubDate>Sat, 02 Jan 2027 01:32:56 GMT</pubDate>
+            <description>Susmak, en büyük cevaptır.</description>
+            <author>Mevlana</author>
         </item>
     </channel>
 </rss>
