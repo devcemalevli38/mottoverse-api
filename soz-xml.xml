@@ -4,15 +4,15 @@
         <title>Yarım Saatlik Rastgele Söz Akışı</title>
         <link>https://github.com/devcemalevli38/rss-feed</link>
         <description>Her yarım saatte rastgele seçilen bir sözü gösteren güncel RSS feed'i.</description>
-        <lastBuildDate>Sat, 02 Jan 2027 01:32:56 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 08:24:48 GMT</lastBuildDate>
         <language>tr</language>
         <item>
-            <title>Söz 231</title>
+            <title>Söz 327</title>
             <link>https://github.com/devcemalevli38/rss-feed</link>
-            <guid isPermaLink="false">quote-1798853576</guid>
-            <pubDate>Sat, 02 Jan 2027 01:32:56 GMT</pubDate>
-            <description>Susmak, en büyük cevaptır.</description>
-            <author>Mevlana</author>
+            <guid isPermaLink="false">quote-1798878288</guid>
+            <pubDate>Sat, 02 Jan 2027 08:24:48 GMT</pubDate>
+            <description>İnsanların en hayırlısı, insanlara faydalı olandır.</description>
+            <author>Hadis-i Şerif</author>
         </item>
     </channel>
 </rss>
